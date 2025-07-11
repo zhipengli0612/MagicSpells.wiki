@@ -1,6 +1,6 @@
 # Useful Links
 * [Main Page](https://github.com/TheComputerGeek2/MagicSpells/wiki)
-* [Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration)
+* [法术配置](https://github.com/zhipengli0612/MagicSpells/wiki/%E6%B3%95%E6%9C%AF%E9%85%8D%E7%BD%AE)
 * [Commands](https://github.com/TheComputerGeek2/MagicSpells/wiki/Commands)
 * [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
 * [Permissions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions)
@@ -51,7 +51,7 @@
 
 
 # Spell Configuration:
-* [[Spell Configuration]]
+* [法术配置](https://github.com/zhipengli0612/MagicSpells/wiki/%E6%B3%95%E6%9C%AF%E9%85%8D%E7%BD%AE)
 * [[No Magic Zones]]
 * [[Spell List]]
 * [[Spell Chaining]]
